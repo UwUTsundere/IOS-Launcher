@@ -10,6 +10,7 @@ A native Android home-screen replacement that mimics the look and gestures of **
 - ⛴️ **Glassy bottom dock** with the four most common system apps (Phone, Messages, Browser, Settings) and a translucent rounded background.
 - 🌫️ **Real glass blur** on the dock and behind Control Center on Android 12+, with a translucent fallback on older Android versions.
 - 📚 **App Library** — swipe left from the last home page to reveal a searchable, alphabetical list of every installed app.
+- 🎛️ **Control Center and Notification Center** — swipe down from the top-right for quick controls or the top-left for notifications.
 - 🟪 **iOS-like wallpaper** — vertical purple→blue gradient as the default backdrop.
 - 🟫 **Squircle icons** — every app icon is masked into the iOS rounded-square shape so the home screen feels visually consistent.
 - 🔘 **Page indicator dots** above the dock.
